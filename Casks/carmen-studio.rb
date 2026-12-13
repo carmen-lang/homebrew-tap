@@ -8,7 +8,7 @@ cask "carmen-studio" do
   homepage "https://carmen-lang.org/studio"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Carmen Studio Preview/Carmen Studio.app"
 
