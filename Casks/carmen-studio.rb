@@ -1,6 +1,6 @@
 cask "carmen-studio" do
-  version "0.1.0-preview.4"
-  sha256 "3cd7e970ccb0cdfe5eac995377f2222b698508a11590ba3d10d6a461c6eee70e"
+  version "0.1.0-preview.5"
+  sha256 "87b1e100f7db1d7fbc6701f24faabdb88311348a25de4d9180260811b4011b50"
 
   url "https://github.com/francescofarina/carmen-studio/releases/download/v#{version}/Carmen-Studio-Preview-arm64.zip"
   name "Carmen Studio"
