@@ -5,7 +5,7 @@ Official Homebrew tap for the [Carmen](https://carmen-lang.org) music programmin
 ## Install Carmen Studio (macOS 14+, Apple silicon)
 
 ```sh
-brew install --cask francescofarina/tap/carmen-studio
+brew install --cask carmen-lang/tap/carmen-studio
 ```
 
 If macOS blocks the unsigned preview on first launch, open **System Settings → Privacy & Security → Open Anyway** or run:
@@ -23,5 +23,5 @@ brew install lilypond
 ## Install the Carmen CLI (`carmen`)
 
 ```sh
-brew install francescofarina/tap/carmen
+brew install carmen-lang/tap/carmen
 ```
