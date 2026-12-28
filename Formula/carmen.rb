@@ -1,8 +1,8 @@
 class Carmen < Formula
   desc "Programming language for music composition, counterpoint, and notation"
   homepage "https://carmen-lang.org"
-  url "https://github.com/francescofarina/carmen-lang/archive/refs/tags/v0.18.2.tar.gz"
-  sha256 "1e87ab9b8ff1f8bd46d985f3a220fb77f4c02bb3922d1b1d45c237984f4efece"
+  url "https://github.com/francescofarina/carmen-lang/archive/refs/tags/v0.18.3.tar.gz"
+  sha256 "f96f452735833ed08167da9d553340b2a5c3f78d8875b354304c3a248bc0d7ec"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "rust" => :build
