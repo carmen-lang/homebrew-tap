@@ -1,24 +1,22 @@
 cask "carmen-studio" do
-  version "0.1.0-preview.16"
-  sha256 "07717fb2545de72bbc7da777fd47cc6c252b74b2f2cbd610a877e0eac81f4973"
+  version "0.1.0-preview.17"
+  sha256 "8891261680a98737aef154c5c7645d226acb07e8660ee27101c3793e9441e53b"
 
-  url "https://github.com/francescofarina/carmen-studio/releases/download/v#{version}/Carmen-Studio-Preview-arm64.zip"
+  url "https://github.com/francescofarina/carmen-studio/releases/download/v#{version}/Carmen-Studio-Preview-arm64.zip",
+      verified: "github.com/francescofarina/carmen-studio/"
   name "Carmen Studio"
-  desc "macOS composition workspace for the Carmen music programming language"
+  desc "Compose, audition and engrave Carmen scores"
   homepage "https://carmen-lang.org/studio"
 
   depends_on arch: :arm64
-  depends_on macos: :sonoma
+  depends_on macos: ">= :sonoma"
 
   app "Carmen Studio Preview/Carmen Studio.app"
 
   caveats <<~EOS
-    Carmen Studio is currently an unsigned development preview.
-    If macOS blocks the first launch, run:
-      xattr -cr "/Applications/Carmen Studio.app"
-    or open System Settings -> Privacy & Security -> Open Anyway.
-
-    For engraved notation and PDF export, install LilyPond:
-      brew install lilypond
+    If macOS blocks this unsigned preview, open System Settings → Privacy & Security → Open Anyway.
+    Instant notation and its PDF export are built in. For optional LilyPond engraving,
+    install LilyPond separately with brew install lilypond. If needed, select bin/lilypond
+    in Carmen Studio → Settings → Notation → Choose LilyPond…
   EOS
 end
